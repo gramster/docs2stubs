@@ -3,11 +3,16 @@
 docs2stubs is a utility that can generate Python type stub files (`.pyi` files)
 for Scientific Python packages that use numpydoc-format docstrings.
 
-See CONTRIBUTING.md for build instructions, or install from PyPI with:
+docs2stubs is not published on PyPI yet, so it cannot be installed with a
+plain `pip install docs2stubs`. Install from source instead:
 
 ```
-python -m pip install docs2stubs
+git clone https://github.com/gramster/docs2stubs.git
+cd docs2stubs
+python -m pip install .
 ```
+
+See CONTRIBUTING.md for the flit-based build instructions.
 
 Usage:
 
